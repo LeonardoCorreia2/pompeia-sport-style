@@ -8,9 +8,9 @@ import catTenis from "@/assets/cat-tenis-tn.jpg";
 import catBones from "@/assets/cat-bones-brand.jpg";
 import catBonesSport from "@/assets/cat-bones-sport.jpg";
 import catShortJordan from "@/assets/cat-short-jordan.jpg";
-import catShortCalca from "@/assets/cat-short-calca-brown.jpg";
-import catCamisaZara from "@/assets/cat-camisa-zara.jpg";
-import catCamisaBrooks from "@/assets/cat-camisa-brooks.jpg";
+import catShortCalca from "@/assets/kvl-jogador-jeans.jpg.asset.json";
+import catCamisaZara from "@/assets/kvl-zara-basica.jpg.asset.json";
+import catCamisaBrooks from "@/assets/kvl-brooks-listrada.jpg.asset.json";
 import catDryfit from "@/assets/cat-camisas-dryfit.jpg";
 import catPolos from "@/assets/cat-camisas-polos.jpg";
 import { InstagramIcon, WhatsAppIcon } from "@/components/kvl/icons";
@@ -40,9 +40,9 @@ const categories = [
   { title: "Bonés & Conjuntos", text: "Agasalhos, bonés e acessórios pra fechar o look.", img: catBones, msg: "bonés e conjuntos" },
   { title: "Bonés Sport e Grife", text: "Aba reta, trucker e dad hat pra qualquer look.", img: catBonesSport, msg: "bonés sport e grife" },
   { title: "Short Jordan", text: "Short de basquete com caimento e presença.", img: catShortJordan, msg: "short jordan" },
-  { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado marrom: short e calça jogador combinando.", img: catShortCalca, msg: "short e calça jogador brown jeans" },
-  { title: "Camisa Zara", text: "Camisa de botão cortada pra sobrar estilo.", img: catCamisaZara, msg: "camisa zara" },
-  { title: "Camisa Brooks Field", text: "Camisa rugby com colarinho e escudo bordado.", img: catCamisaBrooks, msg: "camisa brooks field" },
+  { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado com detalhes destroyed e caimento jogador.", img: catShortCalca.url, msg: "short e calça jogador brown jeans" },
+  { title: "Camisa Zara", text: "Básica e versátil pra completar qualquer look.", img: catCamisaZara.url, msg: "camisa zara" },
+  { title: "Camisa Brooks Field", text: "Listras clássicas e gola redonda pro dia a dia.", img: catCamisaBrooks.url, msg: "camisa brooks field" },
   { title: "Camisas Dryfit", text: "Camisas de treino que secam rápido e aguentam o ritmo.", img: catDryfit, msg: "camisas dryfit" },
   { title: "Camisas Peruans e Gola Polo", text: "Algodão premium em polos e camisas de gola.", img: catPolos, msg: "camisas peruans e gola polo" },
 ];
