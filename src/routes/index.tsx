@@ -3,9 +3,16 @@ import { ArrowRight, Crown, MapPin, MessageCircle, ShieldCheck, Sparkles } from 
 
 import logo from "@/assets/kvl-logo.png";
 import hero from "@/assets/hero-kvl.jpg";
-import catCamisas from "@/assets/cat-camisas-milan.jpg";
+import catTimes from "@/assets/cat-times-brasil.jpg";
 import catTenis from "@/assets/cat-tenis-tn.jpg";
 import catBones from "@/assets/cat-bones-brand.jpg";
+import catBonesSport from "@/assets/cat-bones-sport.jpg";
+import catShortJordan from "@/assets/cat-short-jordan.jpg";
+import catShortCalca from "@/assets/cat-short-calca-brown.jpg";
+import catCamisaZara from "@/assets/cat-camisa-zara.jpg";
+import catCamisaBrooks from "@/assets/cat-camisa-brooks.jpg";
+import catDryfit from "@/assets/cat-camisas-dryfit.jpg";
+import catPolos from "@/assets/cat-camisas-polos.jpg";
 import { InstagramIcon, WhatsAppIcon } from "@/components/kvl/icons";
 import { ADDRESS_LINE, ADDRESS_MAPS_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, WHATSAPP_DISPLAY, whatsappLink } from "@/lib/kvl";
 
@@ -28,9 +35,16 @@ export const Route = createFileRoute("/")({
 });
 
 const categories = [
-  { title: "Camisas & Camisetas", text: "Mantos de time e básicas que vestem bem.", img: catCamisas, msg: "camisas e camisetas" },
+  { title: "Camisas de Times", text: "Mantos de time pra vestir com orgulho.", img: catTimes, msg: "camisas de times" },
   { title: "Tênis", text: "Pisante certo pro dia a dia e pro rolê.", img: catTenis, msg: "tênis" },
   { title: "Bonés & Conjuntos", text: "Agasalhos, bonés e acessórios pra fechar o look.", img: catBones, msg: "bonés e conjuntos" },
+  { title: "Bonés Sport e Grife", text: "Aba reta, trucker e dad hat pra qualquer look.", img: catBonesSport, msg: "bonés sport e grife" },
+  { title: "Short Jordan", text: "Short de basquete com caimento e presença.", img: catShortJordan, msg: "short jordan" },
+  { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado marrom: short e calça jogador combinando.", img: catShortCalca, msg: "short e calça jogador brown jeans" },
+  { title: "Camisa Zara", text: "Camisa de botão cortada pra sobrar estilo.", img: catCamisaZara, msg: "camisa zara" },
+  { title: "Camisa Brooks Field", text: "Camisa rugby com colarinho e escudo bordado.", img: catCamisaBrooks, msg: "camisa brooks field" },
+  { title: "Camisas Dryfit", text: "Camisas de treino que secam rápido e aguentam o ritmo.", img: catDryfit, msg: "camisas dryfit" },
+  { title: "Camisas Peruans e Gola Polo", text: "Algodão premium em polos e camisas de gola.", img: catPolos, msg: "camisas peruans e gola polo" },
 ];
 
 const perks = [
@@ -135,13 +149,15 @@ function Index() {
         </div>
 
         <div className="mt-14 grid gap-6 md:grid-cols-3">
-          {categories.map((c) => (
+          {categories.map((c, i) => (
             <a
               key={c.title}
               href={whatsappLink(`Olá! Quero ver os modelos de ${c.msg} da KVL Grife.`)}
               target="_blank"
               rel="noreferrer"
-              className="group relative block overflow-hidden rounded-lg border border-border bg-card"
+              className={`group relative block overflow-hidden rounded-lg border border-border bg-card${
+                i === categories.length - 1 ? " md:col-start-2" : ""
+              }`}
             >
               <div className="aspect-[4/5] overflow-hidden">
                 <img
@@ -154,8 +170,8 @@ function Index() {
                 />
               </div>
               <div className="absolute inset-x-0 bottom-0 bg-fade-bottom p-6 pt-24">
-                <h3 className="font-display text-3xl uppercase">{c.title}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{c.text}</p>
+                <h3 className="font-display text-3xl uppercase leading-[1.05]">{c.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{c.text}</p>
                 <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-primary">
                   Ver modelos <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </span>
