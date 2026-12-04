@@ -12,7 +12,7 @@ import catShortCalca from "@/assets/kvl-jogador-jeans.jpg.asset.json";
 import catCamisaZara from "@/assets/kvl-zara-basica.jpg.asset.json";
 import catCamisaBrooks from "@/assets/kvl-brooks-listrada.jpg.asset.json";
 import catDryfit from "@/assets/cat-camisas-dryfit.jpg";
-import catPolos from "@/assets/kvl-polos-lacoste.jpg.asset.json";
+import catPolos from "@/assets/cat-camisas-polos.jpg";
 import { InstagramIcon, WhatsAppIcon } from "@/components/kvl/icons";
 import { ADDRESS_LINE, ADDRESS_MAPS_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, WHATSAPP_DISPLAY, whatsappLink } from "@/lib/kvl";
 
@@ -44,7 +44,7 @@ const categories = [
   { title: "Camisa Zara", text: "Básica e versátil pra completar qualquer look.", img: catCamisaZara.url, msg: "camisa zara" },
   { title: "Camisa Brooks Field", text: "Listras clássicas e gola redonda pro dia a dia.", img: catCamisaBrooks.url, msg: "camisa brooks field" },
   { title: "Camisas Dryfit", text: "Camisas de treino que secam rápido e aguentam o ritmo.", img: catDryfit, msg: "camisas dryfit" },
-  { title: "Camisas Peruans e Gola Polo", text: "Algodão premium em polos e camisas de gola.", img: catPolos.url, msg: "camisas peruans e gola polo" },
+  { title: "Camisas Peruans e Gola Polo", text: "Algodão premium em polos e camisas de gola.", img: catPolos, msg: "camisas peruans e gola polo" },
 ];
 
 const perks = [
