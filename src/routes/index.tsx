@@ -40,11 +40,11 @@ const categories = [
   { title: "Bonés & Conjuntos", text: "Agasalhos, bonés e acessórios pra fechar o look.", img: catBones, msg: "bonés e conjuntos" },
   { title: "Bonés Sport e Grife", text: "Aba reta, trucker e dad hat pra qualquer look.", img: catBonesSport, msg: "bonés sport e grife" },
   { title: "Short Jordan", text: "Short de basquete com caimento e presença.", img: catShortJordan, msg: "short jordan" },
-  { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado com detalhes destroyed e caimento jogador.", img: catShortCalca.url, msg: "short e calça jogador brown jeans" },
-  { title: "Camisa Zara", text: "Básica e versátil pra completar qualquer look.", img: catCamisaZara.url, msg: "camisa zara" },
-  { title: "Camisa Brooks Field", text: "Listras clássicas e gola redonda pro dia a dia.", img: catCamisaBrooks.url, msg: "camisa brooks field" },
-  { title: "Camisas Dryfit", text: "Camisas de treino que secam rápido e aguentam o ritmo.", img: catDryfit.url, msg: "camisas dryfit" },
-  { title: "Camisas Polo", text: "Polos Tommy Hilfiger em algodão premium.", img: catPolos.url, msg: "camisas polo Tommy Hilfiger" },
+  { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado com detalhes destroyed e caimento jogador.", img: catShortCalca, msg: "short e calça jogador brown jeans" },
+  { title: "Camisa Zara", text: "Básica e versátil pra completar qualquer look.", img: catCamisaZara, msg: "camisa zara" },
+  { title: "Camisa Brooks Field", text: "Listras clássicas e gola redonda pro dia a dia.", img: catCamisaBrooks, msg: "camisa brooks field" },
+  { title: "Camisas Dryfit", text: "Camisas de treino que secam rápido e aguentam o ritmo.", img: catDryfit, msg: "camisas dryfit" },
+  { title: "Camisas Polo", text: "Polos Tommy Hilfiger em algodão premium.", img: catPolos, msg: "camisas polo Tommy Hilfiger" },
 ];
 
 const perks = [
