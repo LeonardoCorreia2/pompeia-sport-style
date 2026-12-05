@@ -10,3 +10,4 @@
 - [x] Adicionar cards: Bonés Sport e Grife, Short Jordan, Short e Calça Jogador Brown Jeans, Camisa Zara, Camisa Brooks Field, Camisas Dryfit, Camisas Peruans e Gola Polo
 - [x] Ajustar fotos: Zara básica, Brooks Field listrada e short/calça jeans lavado conforme referências
 - [x] Atualizar e conferir WhatsApp +55 14 99862-7245 e novo endereço em todos os links
+- [x] Atualizar fotos Zara, Brooks Field, Dryfit e Peruanas; renomear card para "Peruanas"
