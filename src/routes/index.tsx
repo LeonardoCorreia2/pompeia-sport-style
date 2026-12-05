@@ -9,7 +9,7 @@ import catBones from "@/assets/cat-bones-brand.jpg";
 import catBonesSport from "@/assets/cat-bones-sport.jpg";
 import catShortJordan from "@/assets/cat-short-jordan.jpg";
 import catShortCalca from "@/assets/kvl-jogador-jeans.jpg.asset.json";
-import catCamisaZara from "@/assets/kvl-zara-preta.jpg.asset.json";
+import catCamisaZara from "@/assets/kvl-zara-etiqueta.jpg.asset.json";
 import catCamisaBrooks from "@/assets/kvl-brooks-preta-branca.jpg.asset.json";
 import catDryfit from "@/assets/kvl-dryfit-nike.jpg.asset.json";
 import catPolos from "@/assets/kvl-peruanas-tommy.jpg.asset.json";
