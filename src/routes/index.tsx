@@ -44,7 +44,7 @@ const categories = [
   { title: "Camisa Zara", text: "Básica e versátil pra completar qualquer look.", img: catCamisaZara.url, msg: "camisa zara" },
   { title: "Camisa Brooks Field", text: "Listras clássicas e gola redonda pro dia a dia.", img: catCamisaBrooks.url, msg: "camisa brooks field" },
   { title: "Camisas Dryfit", text: "Camisas de treino que secam rápido e aguentam o ritmo.", img: catDryfit.url, msg: "camisas dryfit" },
-  { title: "Peruanas", text: "Polos Tommy Hilfiger em algodão premium.", img: catPolos.url, msg: "camisas peruanas Tommy Hilfiger" },
+  { title: "Camisas Polo", text: "Polos Tommy Hilfiger em algodão premium.", img: catPolos.url, msg: "camisas polo Tommy Hilfiger" },
 ];
 
 const perks = [
