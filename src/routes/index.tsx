@@ -41,10 +41,10 @@ export const Route = createFileRoute("/")({
 const categories = [
   { title: "Tênis AirMax TN", text: "Pisante certo pro dia a dia e pro rolê.", img: catTenis, msg: "tênis Air Max TN" },
   {
-    title: "Tênis Mizuno Pro 14",
+    title: "Tênis Mizuno",
     text: "Design futurista e amortecimento pra acompanhar seu ritmo.",
     img: catMizuno.url,
-    msg: "tênis Mizuno Pro 14",
+    msg: "tênis Mizuno",
   },
   {
     title: "Tênis Tommy Hilfiger",
