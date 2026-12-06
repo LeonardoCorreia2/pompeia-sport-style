@@ -12,5 +12,5 @@
 - [x] Atualizar e conferir WhatsApp +55 14 99862-7245 e novo endereço em todos os links
 - [x] Atualizar fotos Zara, Brooks Field, Dryfit e Peruanas; renomear card para "Peruanas"
 - [x] Renomear card "Peruanas" → "Camisas Polo"
-- [ ] Renomear Tênis para "Tênis Air Max TN" e adicionar Mizuno Pro 14 e Tênis Tommy, lado a lado
-- [ ] Adicionar cards "Moletom" (Nike/Puma) e "Chinelo Kenner e de Grife" com os dois modelos de referência
+- [x] Renomear Tênis para "Tênis AirMax TN" e adicionar Mizuno Pro 14 preto/vermelho e Tênis Tommy, lado a lado
+- [x] Adicionar cards "Moletom" (Nike/Puma) e "Chinelo Kenner e de Grife" com os dois modelos de referência

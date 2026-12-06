@@ -5,6 +5,10 @@ import logo from "@/assets/kvl-logo.png";
 import hero from "@/assets/hero-kvl.jpg";
 import catTimes from "@/assets/cat-times-brasil.jpg";
 import catTenis from "@/assets/cat-tenis-tn.jpg";
+import catMizuno from "@/assets/cat-tenis-mizuno-pro-14.jpg.asset.json";
+import catTommy from "@/assets/cat-tenis-tommy.jpg.asset.json";
+import catMoletom from "@/assets/cat-moletom-nike-puma.jpg.asset.json";
+import catChinelo from "@/assets/cat-chinelo-kenner-grife.jpg.asset.json";
 import catBones from "@/assets/cat-bones-brand.jpg";
 import catBonesSport from "@/assets/cat-bones-sport.jpg";
 import catShortJordan from "@/assets/cat-short-jordan.jpg";
@@ -35,8 +39,32 @@ export const Route = createFileRoute("/")({
 });
 
 const categories = [
+  { title: "Tênis AirMax TN", text: "Pisante certo pro dia a dia e pro rolê.", img: catTenis, msg: "tênis Air Max TN" },
+  {
+    title: "Tênis Mizuno Pro 14",
+    text: "Design futurista e amortecimento pra acompanhar seu ritmo.",
+    img: catMizuno.url,
+    msg: "tênis Mizuno Pro 14",
+  },
+  {
+    title: "Tênis Tommy Hilfiger",
+    text: "Couro branco com listras clássicas e estilo premium.",
+    img: catTommy.url,
+    msg: "tênis Tommy Hilfiger",
+  },
   { title: "Camisas de Times", text: "Mantos de time pra vestir com orgulho.", img: catTimes, msg: "camisas de times" },
-  { title: "Tênis", text: "Pisante certo pro dia a dia e pro rolê.", img: catTenis, msg: "tênis" },
+  {
+    title: "Moletom",
+    text: "Modelos Nike e Puma com conforto e presença.",
+    img: catMoletom.url,
+    msg: "moletons Nike e Puma",
+  },
+  {
+    title: "Chinelo Kenner e de Grife",
+    text: "Kenner e slides de grife pra relaxar com estilo.",
+    img: catChinelo.url,
+    msg: "chinelos Kenner e de grife",
+  },
   { title: "Bonés & Conjuntos", text: "Agasalhos, bonés e acessórios pra fechar o look.", img: catBones, msg: "bonés e conjuntos" },
   { title: "Bonés Sport e Grife", text: "Aba reta, trucker e dad hat pra qualquer look.", img: catBonesSport, msg: "bonés sport e grife" },
   { title: "Short Jordan", text: "Short de basquete com caimento e presença.", img: catShortJordan, msg: "short jordan" },
@@ -149,15 +177,13 @@ function Index() {
         </div>
 
         <div className="mt-14 grid gap-6 md:grid-cols-3">
-          {categories.map((c, i) => (
+          {categories.map((c) => (
             <a
               key={c.title}
               href={whatsappLink(`Olá! Quero ver os modelos de ${c.msg} da KVL Grife.`)}
               target="_blank"
               rel="noreferrer"
-              className={`group relative block overflow-hidden rounded-lg border border-border bg-card${
-                i === categories.length - 1 ? " md:col-start-2" : ""
-              }`}
+              className="group relative block overflow-hidden rounded-lg border border-border bg-card"
             >
               <div className="aspect-[4/5] overflow-hidden">
                 <img
