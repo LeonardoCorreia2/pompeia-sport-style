@@ -8,7 +8,7 @@ import catTenis from "@/assets/cat-tenis-tn.jpg";
 import catMizuno from "@/assets/cat-tenis-mizuno-pro-14.jpg.asset.json";
 import catTommy from "@/assets/cat-tenis-tommy.jpg.asset.json";
 import catMoletom from "@/assets/cat-moletom-nike-puma.jpg.asset.json";
-import catChinelo from "@/assets/cat-chinelo-kenner-grife.jpg.asset.json";
+import catChinelo from "@/assets/cat-chinelo-kenner-grife-sem-marca.jpg.asset.json";
 import catBones from "@/assets/cat-bones-brand.jpg";
 import catBonesSport from "@/assets/cat-bones-sport.jpg";
 import catShortJordan from "@/assets/cat-short-jordan.jpg";
