@@ -82,7 +82,7 @@ const perks = [
   { icon: ShieldCheck, title: "Compra com confiança", text: "Loja com presença ativa no Instagram e clientes de verdade." },
 ];
 
-const marquee = ["Um projeto que já nasceu grande", "KVL Grife", "Esporte & Streetwear", "Estilo de verdade"];
+const marquee = ["Um projeto que já nasceu grande", "KVL Grife", "Esporte & Grife", "Estilo de verdade"];
 
 function Index() {
   return (
@@ -133,7 +133,7 @@ function Index() {
               <span className="text-primary">grande.</span>
             </h1>
             <p className="mt-6 max-w-lg animate-rise text-lg text-muted-foreground [animation-delay:300ms]">
-              Artigos esportivos e streetwear pra quem veste atitude. Camisas, tênis, bonés e conjuntos com o estilo
+              Artigos esportivos e grife pra quem veste atitude. Camisas, tênis, bonés e conjuntos com o estilo
               KVL.
             </p>
             <div className="mt-10 flex animate-rise flex-wrap gap-4 [animation-delay:400ms]">
