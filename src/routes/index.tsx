@@ -9,7 +9,7 @@ import catMizuno from "@/assets/cat-tenis-mizuno-pro-14.jpg";
 import catTommy from "@/assets/cat-tenis-tommy.jpg";
 import catMoletom from "@/assets/cat-moletom-nike-puma.jpg";
 import catChinelo from "@/assets/chinelo-kenner-grife-sem-marca.jpg";
-import catConjuntos from "@/assets/conjuntos-preto-branco.jpg.asset.json";
+import catConjuntos from "@/assets/frasenascosta.jpg";
 import catBonesSport from "@/assets/cat-bones-sport.jpg";
 import catShortJordan from "@/assets/cat-short-jordan.jpg";
 import catShortCalca from "@/assets/kvl-jogador-jeans-reta.jpg";
@@ -66,7 +66,7 @@ const categories = [
     img: catChinelo,
     msg: "chinelos Kenner e de grife",
   },
-  { title: "Conjuntos", text: "Conjunto de frio e calor", img: catConjuntos.url, msg: "conjuntos de frio e calor" },
+  { title: "Conjuntos", text: "Conjunto de frio e calor", img: catConjuntos, msg: "conjuntos de frio e calor" },
   { title: "Bonés Sport e Grife", text: "Aba reta, trucker e dad hat pra qualquer look.", img: catBonesSport, msg: "bonés sport e grife" },
   { title: "Short Jordan", text: "Short de basquete com caimento e presença.", img: catShortJordan, msg: "short jordan" },
   { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado com detalhes destroyed e caimento jogador.", img: catShortCalca, msg: "short e calça jogador brown jeans" },
