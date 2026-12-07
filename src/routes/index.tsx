@@ -9,7 +9,7 @@ import catMizuno from "@/assets/cat-tenis-mizuno-pro-14.jpg";
 import catTommy from "@/assets/cat-tenis-tommy.jpg";
 import catMoletom from "@/assets/cat-moletom-nike-puma.jpg";
 import catChinelo from "@/assets/chinelo-kenner-grife-sem-marca.jpg";
-import catConjuntos from "@/assets/conjuntos-frase-costas.jpg.asset.json";
+import catConjuntos from "@/assets/conjuntos-preto-branco.jpg.asset.json";
 import catBonesSport from "@/assets/cat-bones-sport.jpg";
 import catShortJordan from "@/assets/cat-short-jordan.jpg";
 import catShortCalca from "@/assets/kvl-jogador-jeans-reta.jpg";

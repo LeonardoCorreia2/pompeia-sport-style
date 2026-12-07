@@ -18,3 +18,4 @@
 
 - [x] Trocar "streetwear" por "grife" na animação que rola e no texto do início
 - [x] Ajustar card para "Conjuntos", descrição "Conjunto de frio e calor" e foto com a frase nas costas da referência
+- [x] Trocar fundo de madeira da foto dos Conjuntos por preto liso e o azul-turquesa por branco, mantendo a frase
