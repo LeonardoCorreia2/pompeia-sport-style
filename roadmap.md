@@ -14,3 +14,4 @@
 - [x] Renomear card "Peruanas" → "Camisas Polo"
 - [x] Renomear Tênis para "Tênis AirMax TN" e adicionar Mizuno Pro 14 preto/vermelho e Tênis Tommy, lado a lado
 - [x] Adicionar cards "Moletom" (Nike/Puma) e "Chinelo Kenner e de Grife" com os dois modelos de referência
+- [x] Trocar OFICIAL por GRIFE na logo, manter KVL e o desenho e entregar JPG nos Arquivos

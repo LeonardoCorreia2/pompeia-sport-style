@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, Crown, MapPin, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
 
-import logo from "@/assets/kvl-logo.png";
+import logoAsset from "@/assets/kvl-logo-grife.png.asset.json";
 import hero from "@/assets/hero-kvl.jpg";
 import catTimes from "@/assets/cat-times-brasil.jpg";
 import catTenis from "@/assets/cat-tenis-tn.jpg";
@@ -21,6 +21,7 @@ import { InstagramIcon, WhatsAppIcon } from "@/components/kvl/icons";
 import { ADDRESS_LINE, ADDRESS_MAPS_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, WHATSAPP_DISPLAY, whatsappLink } from "@/lib/kvl";
 
 const TITLE = "KVL Grife — Um projeto que já nasceu grande";
+const logo = logoAsset.url;
 const DESCRIPTION =
   "KVL Grife: artigos esportivos e streetwear com estilo. Camisas, tênis, bonés e conjuntos. Peça pelo WhatsApp.";
 
@@ -119,7 +120,7 @@ function Index() {
           <div className="max-w-2xl">
             <img
               src={logo}
-              alt="KVL Oficial"
+              alt="KVL Grife"
               className="w-64 animate-rise drop-shadow-2xl md:w-96"
               width={384}
               height={256}
@@ -212,7 +213,7 @@ function Index() {
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-24 md:grid-cols-2 md:px-8 md:py-32">
           <div className="relative flex justify-center">
             <div className="absolute inset-0 m-auto h-72 w-72 rounded-full bg-primary/20 blur-3xl" />
-            <img src={logo} alt="Logo KVL Oficial" loading="lazy" className="relative w-full max-w-md" width={448} height={299} />
+            <img src={logo} alt="Logo KVL Grife" loading="lazy" className="relative w-full max-w-md" width={448} height={299} />
           </div>
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary">Sobre a KVL</p>
