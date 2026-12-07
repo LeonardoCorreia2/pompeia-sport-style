@@ -17,3 +17,4 @@
 - [x] Trocar OFICIAL por GRIFE na logo, manter KVL e o desenho e entregar JPG nos Arquivos
 
 - [x] Trocar "streetwear" por "grife" na animação que rola e no texto do início
+- [x] Ajustar card para "Conjuntos", descrição "Conjunto de frio e calor" e foto com a frase nas costas da referência
