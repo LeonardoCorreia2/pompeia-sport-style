@@ -66,7 +66,7 @@ const categories = [
     img: catChinelo,
     msg: "chinelos Kenner e de grife",
   },
-  { title: "Bonés & Conjuntos", text: "Agasalhos, bonés e acessórios pra fechar o look.", img: catBones, msg: "bonés e conjuntos" },
+  { title: "Conjuntos", text: "Agasalhos e conjuntos pra fechar o look.", img: catBones, msg: "conjuntos" },
   { title: "Bonés Sport e Grife", text: "Aba reta, trucker e dad hat pra qualquer look.", img: catBonesSport, msg: "bonés sport e grife" },
   { title: "Short Jordan", text: "Short de basquete com caimento e presença.", img: catShortJordan, msg: "short jordan" },
   { title: "Short e Calça Jogador Brown Jeans", text: "Jeans lavado com detalhes destroyed e caimento jogador.", img: catShortCalca, msg: "short e calça jogador brown jeans" },
