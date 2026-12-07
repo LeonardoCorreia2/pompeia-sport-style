@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, Crown, MapPin, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
 
-import logoAsset from "@/assets/kvl-logo-grife.png.asset.json";
+import logoAsset from "@/assets/kvl-logo-grife.png";
 import hero from "@/assets/hero-kvl.jpg";
 import catTimes from "@/assets/cat-times-brasil.jpg";
 import catTenis from "@/assets/cat-tenis-tn.jpg";
@@ -21,7 +21,7 @@ import { InstagramIcon, WhatsAppIcon } from "@/components/kvl/icons";
 import { ADDRESS_LINE, ADDRESS_MAPS_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, WHATSAPP_DISPLAY, whatsappLink } from "@/lib/kvl";
 
 const TITLE = "KVL Grife — Um projeto que já nasceu grande";
-const logo = logoAsset.url;
+const logo = logoAsset;
 const DESCRIPTION =
   "KVL Grife: artigos esportivos e streetwear com estilo. Camisas, tênis, bonés e conjuntos. Peça pelo WhatsApp.";
 
